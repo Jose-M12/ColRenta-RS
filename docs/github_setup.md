@@ -16,25 +16,63 @@ Repository: **https://github.com/Jose-M12/ColRenta-RS**
 
 ---
 
-## First Push (You — Authentication Required)
+## First Push — SSH (Recommended)
 
-### Option A — SSH (recommended if key is on GitHub)
+Remote is already configured as:
 
-1. Add your SSH public key to GitHub:  
-   **Settings → SSH and GPG keys → New SSH key**
+```
+git@github.com:Jose-M12/ColRenta-RS.git
+```
 
-   ```bash
-   cat ~/.ssh/id_ed25519.pub
-   ```
+### Step 1 — Ensure SSH key is on GitHub
 
-2. Push:
+On **your machine** (where you can read the private key):
 
-   ```bash
-   cd /work/scripts/Income_Tax_return_Colombia
-   git push -u origin main
-   ```
+```bash
+# Show public key (add to GitHub if not already there)
+cat ~/.ssh/id_ed25519.pub
+# or:
+ssh-keygen -y -f ~/.ssh/id_ed25519
+```
 
-### Option B — HTTPS + Personal Access Token
+Add at: **https://github.com/settings/keys** → **New SSH key**
+
+### Step 2 — Fix key permissions (if needed)
+
+```bash
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/id_ed25519
+```
+
+### Step 3 — Push (one command)
+
+```bash
+cd /work/scripts/Income_Tax_return_Colombia
+./scripts/push-to-github.sh
+```
+
+Or manually:
+
+```bash
+cd /work/scripts/Income_Tax_return_Colombia
+ssh -T git@github.com          # should say "Hi Jose-M12! ..."
+git push -u origin main
+```
+
+### From Isolation agent container
+
+If the container key is root-owned and unreadable, run push **from the host**:
+
+```bash
+cd ~/Scripts/Development/Isolation   # or your Isolation path
+./agent grok-1 run "cd /work/scripts/Income_Tax_return_Colombia && ./scripts/push-to-github.sh"
+```
+
+Or clone/push from host directly if `/work` is mounted at a host path.
+
+---
+
+## Alternative — HTTPS + Personal Access Token
 
 1. Create a PAT: GitHub → **Settings → Developer settings → Personal access tokens**  
    Scopes: `repo`
