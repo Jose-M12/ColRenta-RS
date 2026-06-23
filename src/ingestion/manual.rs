@@ -1,0 +1,1 @@
+//! Manual TUI wizard — primary ingestion path (see cli/ui/tui.rs and cli/wizard.mjs).

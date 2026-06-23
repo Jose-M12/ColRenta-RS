@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Rust build
+target/
+dist/
+
+# Runtime / local data (PII — never commit)
+data/colrenta.db
+data/exports/
+*.db
+*.db-journal
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test artifacts
+coverage/
+.nyc_output/

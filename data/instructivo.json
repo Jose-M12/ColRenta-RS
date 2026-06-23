@@ -1,0 +1,38 @@
+{
+  "profile": {
+    "title": "Perfil del declarante",
+    "text": "Seleccione el tipo de ingresos que percibió durante el año gravable 2025. Esto determina las cédulas que debe diligenciar en el Formulario 210 (Art. 330-337 E.T.)."
+  },
+  "cedula": {
+    "title": "Cédula General — Renta de trabajo",
+    "text": "Ingrese los valores de la casilla 32 (ingresos brutos de salarios) y casilla 33 (aportes obligatorios a salud y pensión del empleado). Art. 206 E.T. — Los aportes obligatorios son deducibles."
+  },
+  "honorarios": {
+    "title": "Honorarios / Servicios independientes",
+    "text": "Ingrese ingresos por honorarios (casilla 36). Puede deducir costos y gastos necesarios (Art. 107) o aplicar renta exenta del 25% si no tiene más de un empleado (Art. 206-5 E.T.)."
+  },
+  "pensiones": {
+    "title": "Cédula de Pensiones",
+    "text": "Ingrese el valor total de las mesadas pensionales recibidas. Las primeras 1.000 UVT mensuales están exentas (Art. 206-2 E.T.)."
+  },
+  "patrimonio": {
+    "title": "Patrimonio bruto y deudas",
+    "text": "Declare el valor total de sus bienes (activos) y deudas vigentes al 31 de diciembre. Si el patrimonio líquido supera 72.000 UVT, puede estar obligado al Impuesto al Patrimonio (Art. 292-3 E.T.)."
+  },
+  "deducciones": {
+    "title": "Deducciones y rentas exentas",
+    "text": "Declare dependientes (72 UVT c/u, máx. 4), medicina prepagada (16 UVT/mes), intereses de vivienda (100 UVT/mes), AFC/FPV (30% ingresos, máx. 3.800 UVT), y compras con factura electrónica (1%, máx. 240 UVT)."
+  },
+  "review": {
+    "title": "Revisión final",
+    "text": "Verifique todos los valores antes de calcular. Compare con su certificado de ingresos y retenciones (Formulario 220) y extractos bancarios."
+  },
+  "launch": {
+    "title": "ColRenta-RS v1.0",
+    "text": "Declaración de Renta Personas Naturales — Año gravable 2025 / Presentación 2026. 100% local, sin enviar datos a servidores externos."
+  },
+  "config": {
+    "title": "Configuración",
+    "text": "Seleccione el año gravable y el modo del motor de cálculo. Los valores UVT se ajustan automáticamente según el año (2024: 47.065, 2025: 52.374, 2026: 55.138 COP)."
+  }
+}

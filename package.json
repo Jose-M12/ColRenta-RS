@@ -1,0 +1,26 @@
+{
+  "name": "colrenta-rs",
+  "version": "1.0.0",
+  "description": "ColRenta-RS — Declaración de Renta local y privada (Formulario 210)",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/patch-engine.mjs",
+    "start": "node server.mjs",
+    "web": "node server.mjs",
+    "cli": "node cli/wizard.mjs",
+    "demo": "node cli/wizard.mjs --demo",
+    "test": "node scripts/test-full.mjs",
+    "test:full": "node scripts/test-full.mjs",
+    "calculate": "node engine/calculate.mjs",
+    "build:rust": "cargo build --release"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.5.0",
+    "colombia-tax-engine": "^1.2.0",
+    "pdfkit": "^0.19.1",
+    "sql.js": "^1.14.1"
+  }
+}

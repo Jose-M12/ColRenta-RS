@@ -1,0 +1,64 @@
+{
+  "ingestion": {
+    "method": "manual",
+    "timestamp": "2026-06-23T12:00:00Z",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "cc": "1234567890",
+    "name": "Carlos Rodríguez",
+    "year": 2025,
+    "isResident": true,
+    "profiles": ["empleado", "independiente", "mixto"]
+  },
+  "flags": {
+    "tieneDependientes": true,
+    "patrimonioMayorUmbral": true,
+    "ingresosExterior": false,
+    "gananciaOcasional": false
+  },
+  "cedulas": {
+    "trabajo": {
+      "casilla32": 180000000,
+      "casilla33_salud": 7200000,
+      "casilla33_pension": 7200000,
+      "casilla33_fsp": 1800000,
+      "retencion": 15000000
+    },
+    "honorarios": {
+      "casilla36": 60000000,
+      "costos": 15000000,
+      "salud": 2400000,
+      "pension": 2400000,
+      "retencion": 3000000,
+      "hasMoreThanOneEmployee": false
+    },
+    "capital": {
+      "casilla38": 48000000,
+      "costos": 8000000,
+      "retencion": 1680000
+    },
+    "dividendos": {
+      "casilla40": 80000000
+    },
+    "pensiones": {
+      "casilla42": 0
+    }
+  },
+  "patrimonio": {
+    "inmuebles": 520000000,
+    "cuentas": 80000000,
+    "vehiculos": 60000000,
+    "deudas": 200000000
+  },
+  "special": {
+    "dependientes": 2,
+    "salud_prepagada": 10000000,
+    "intereses_vivienda": 18000000,
+    "gmf": 600000,
+    "afc": 30000000,
+    "compras_factura_1pct": 4500000,
+    "donacion_alimentos": 5000000
+  },
+  "issues": []
+}
